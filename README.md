@@ -1,5 +1,7 @@
 # Flames of War Streaming Setup
 
+<p align="center"><a href="https://ko-fi.com/X8E02CYVBM"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support Warfare WorkShop on Ko-fi"></a></p>
+
 ## Descripción
 
 Este repositorio recoge los distintos experimentos y prototipos necesarios para construir un sistema de streaming para partidas
@@ -177,3 +179,9 @@ El workflow `.github/workflows/ci.yml` ejecuta ambas suites en cada pull request
 ## Licencia
 
 Este proyecto está licenciado bajo la licencia BSD-3-Clause. Consulta el archivo `LICENSE` para más detalles.
+
+## Apoya a Warfare WorkShop
+
+Si este proyecto te resulta útil, puedes invitarme a un café en Ko-fi. Tu apoyo me ayuda a dedicar más tiempo al desarrollo y las pruebas.
+
+<p align="center"><a href="https://ko-fi.com/X8E02CYVBM"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support Warfare WorkShop on Ko-fi"></a></p>

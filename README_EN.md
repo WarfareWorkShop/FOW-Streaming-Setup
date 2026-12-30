@@ -1,5 +1,7 @@
 # Flames of War Streaming Setup
 
+<p align="center"><a href="https://ko-fi.com/X8E02CYVBM"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support Warfare WorkShop on Ko-fi"></a></p>
+
 ## Description
 
 This repository collects the different experiments and prototypes required to build a streaming system for Flames of War matches. The code currently included covers basic features and serves as a starting point for future iterations.
@@ -173,3 +175,9 @@ Contributions are welcome! Open an issue to discuss new ideas or submit a pull r
 ## License
 
 This project is licensed under the BSD-3-Clause License. See the `LICENSE` file for more details.
+
+## Support Warfare WorkShop
+
+If you find this project useful, consider buying me a coffee on Ko-fi. Your support helps me spend more time on development and testing.
+
+<p align="center"><a href="https://ko-fi.com/X8E02CYVBM"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support Warfare WorkShop on Ko-fi"></a></p>
